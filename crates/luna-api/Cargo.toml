@@ -1,0 +1,31 @@
+[package]
+name = "luna-api"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[features]
+default = ["default-frontends"]
+default-frontends = ["lua51", "luajit21"]
+lua51 = ["dep:luna-lua51"]
+luajit21 = ["dep:luna-luajit21"]
+
+[dependencies]
+luna-ast = { path = "../luna-ast" }
+luna-base = { path = "../luna-base" }
+luna-bytecode = { path = "../luna-bytecode" }
+luna-dialect-api = { path = "../luna-dialect-api" }
+luna-emit-debug = { path = "../luna-emit-debug" }
+luna-emit-lua = { path = "../luna-emit-lua" }
+luna-graph = { path = "../luna-graph" }
+luna-lift-lua = { path = "../luna-lift-lua" }
+luna-lua51 = { path = "../luna-lua51", optional = true }
+luna-luajit21 = { path = "../luna-luajit21", optional = true }
+luna-mir = { path = "../luna-mir" }
+luna-reader = { path = "../luna-reader" }
+luna-recover = { path = "../luna-recover" }
+luna-ssa = { path = "../luna-ssa" }
+luna-symbol = { path = "../luna-symbol" }
+
+[lib]
+path = "src/lib.rs"

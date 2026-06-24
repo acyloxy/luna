@@ -1,0 +1,15 @@
+[package]
+name = "luna-luajit21"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+luna-base = { path = "../luna-base" }
+luna-bytecode = { path = "../luna-bytecode" }
+luna-dialect-api = { path = "../luna-dialect-api" }
+luna-mir = { path = "../luna-mir" }
+luna-reader = { path = "../luna-reader" }
+
+[lib]
+path = "src/lib.rs"

@@ -1,0 +1,26 @@
+[workspace]
+resolver = "3"
+members = [
+    "crates/luna-base",
+    "crates/luna-bytecode",
+    "crates/luna-dialect-api",
+    "crates/luna-reader",
+    "crates/luna-lua51",
+    "crates/luna-luajit21",
+    "crates/luna-mir",
+    "crates/luna-graph",
+    "crates/luna-recover",
+    "crates/luna-lift-lua",
+    "crates/luna-ast",
+    "crates/luna-symbol",
+    "crates/luna-emit-lua",
+    "crates/luna-emit-debug",
+    "crates/luna-ssa",
+    "crates/luna-api",
+    "crates/luna-cli",
+]
+
+[workspace.package]
+edition = "2024"
+version = "0.1.0"
+license = "MIT OR Apache-2.0"

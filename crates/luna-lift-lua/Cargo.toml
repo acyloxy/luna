@@ -1,0 +1,17 @@
+[package]
+name = "luna-lift-lua"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+luna-ast = { path = "../luna-ast" }
+luna-base = { path = "../luna-base" }
+luna-bytecode = { path = "../luna-bytecode" }
+luna-mir = { path = "../luna-mir" }
+luna-recover = { path = "../luna-recover" }
+luna-ssa = { path = "../luna-ssa" }
+luna-symbol = { path = "../luna-symbol" }
+
+[lib]
+path = "src/lib.rs"

@@ -1,0 +1,13 @@
+[package]
+name = "luna-ast"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+luna-base = { path = "../luna-base" }
+luna-bytecode = { path = "../luna-bytecode" }
+luna-symbol = { path = "../luna-symbol" }
+
+[lib]
+path = "src/lib.rs"

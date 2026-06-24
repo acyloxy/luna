@@ -1,0 +1,16 @@
+[package]
+name = "luna-emit-debug"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+luna-base = { path = "../luna-base" }
+luna-bytecode = { path = "../luna-bytecode" }
+luna-graph = { path = "../luna-graph" }
+luna-mir = { path = "../luna-mir" }
+luna-recover = { path = "../luna-recover" }
+luna-ssa = { path = "../luna-ssa" }
+
+[lib]
+path = "src/lib.rs"

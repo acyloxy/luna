@@ -1,0 +1,12 @@
+[package]
+name = "luna-cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "luna"
+path = "src/main.rs"
+
+[dependencies]
+luna-api = { path = "../luna-api" }

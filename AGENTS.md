@@ -2,7 +2,7 @@
 
 This is a Rust project. Agents should prioritize correctness, safety, readability, and maintainability when making changes.
 
-Before modifying code, inspect the repository structure and existing conventions. Prefer following the style and patterns already present in the codebase over introducing new abstractions or dependencies.
+Before modifying code, inspect the repository structure and existing conventions.
 
 ## Common Commands
 
@@ -172,10 +172,6 @@ Never hard-code credentials, tokens, private keys, or secrets.
 
 ## Git Practices
 
-Keep changes focused and minimal.
-
-Do not modify unrelated files. Do not reformat large sections of code unless formatting is the purpose of the change.
-
 When preparing a final response, summarize:
 
 * What changed
@@ -188,12 +184,8 @@ When preparing a final response, summarize:
 Agents should:
 
 * Read relevant code before editing.
-* Make the smallest reasonable change.
-* Preserve existing behavior unless asked to change it.
 * Ask for clarification when requirements are ambiguous and the ambiguity materially affects the solution.
 * Prefer deterministic, testable implementations.
-* Avoid speculative rewrites.
-* Avoid introducing new architecture unless clearly warranted.
 
 Agents should not:
 
@@ -212,5 +204,4 @@ Before finishing, verify:
 * Lints pass with `cargo clippy` where practical.
 * Tests pass with `cargo test`.
 * Documentation is updated if behavior changed.
-* No unrelated files were modified.
 * No secrets or sensitive data were added.

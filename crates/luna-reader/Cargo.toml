@@ -1,0 +1,11 @@
+[package]
+name = "luna-reader"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+luna-base = { path = "../luna-base" }
+
+[lib]
+path = "src/lib.rs"

@@ -1,0 +1,14 @@
+[package]
+name = "luna-recover"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+luna-base = { path = "../luna-base" }
+luna-graph = { path = "../luna-graph" }
+luna-mir = { path = "../luna-mir" }
+luna-ssa = { path = "../luna-ssa" }
+
+[lib]
+path = "src/lib.rs"

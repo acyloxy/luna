@@ -1,0 +1,3 @@
+local a, b = ...
+local t = {a, b}
+return t[1], t[2]
